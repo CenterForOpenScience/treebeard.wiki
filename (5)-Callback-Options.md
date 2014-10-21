@@ -1,4 +1,5 @@
 ## Event Callbacks
+### deletecheck
 * `deletecheck : function()`: When user attempts to delete a row, allows for checking permissions etc.
 
 Example:
@@ -7,6 +8,7 @@ deletecheck : function(){
             // this = item to be deleted.
         }
 ```
+### ondelete
 * `ondelete : function()`: When row is deleted successfully, allows for additional functionality.
 
 Example:
@@ -16,7 +18,7 @@ ondelete : function(){
             console.log("ondelete", this);
         }
 ```
-
+### movecheck
 * `movecheck : function(to, from)`: This method gives the users an option to do checks and define their return.
 
 Example:
@@ -28,7 +30,7 @@ Example:
             return true;
         }
 ```
-
+### onmove
 * `onmove : function(to, from)` : After move happens, allows for additional functionality.
 
 Example:
@@ -39,7 +41,7 @@ onmove : function(to, from){  // After move happens
             console.log("onmove: to", to, "from", from);
         }
 ```
-
+### addcheck
 * `addcheck : function(item, file)`: When user attempts to add a row, allows for checking permissions etc.
 
 Example:
@@ -50,7 +52,7 @@ addcheck : function(item, file){
             return true; 
         },
 ```
-
+### onadd
 * `onadd : function(item, response)`: After add happens, allows for additional functionality.
 
 Example:
@@ -60,7 +62,7 @@ onadd : function(item, response){
             // response : what's returned from the server
         }
 ```
-
+### onselectrow
 * `onselectrow : function()`: After selecting a row, allows for additional functionality.
 
 Example:
@@ -70,7 +72,7 @@ onselectrow : function(){
             console.log("onselectrow", this);
         }
 ```
-
+### ontogglefolder
 * `ontogglefolder : function()`: After toggling the open/close button on a folder, allows for additional functionality.
 
 Example:
