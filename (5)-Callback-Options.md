@@ -1,3 +1,4 @@
+## Event Callbacks
 * `deletecheck : function()`: When user attempts to delete a row, allows for checking permissions etc.
 * `ondelete : function()`: When row is deleted successfully, allows for additional functionality. In this callback, `this` = the parent of the deleted row.
 * `movecheck : function(to, from)`: This method gives the users an option to do checks and define their return. In this callback, `to` = actual tree object we are moving to and `from` = actual tree object we are moving.
