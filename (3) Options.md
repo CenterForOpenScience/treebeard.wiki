@@ -9,8 +9,33 @@ var options = {
         showPaginate : false    // Show the buttons that allow users to switch between scroll and paginate.
     };
 ```
-## Loading Data from a Server
-The options include a `filesData` field and a URL can be passed into it to load a JSON file from a server/specific path.
+## Loading Data to the Grid
+The options include the `filesData` property which can take either an array you made yourself or an URL.
+
+If you are inputting your data as an array of objects, it must have the `id`, `name`, and  `kind`(either `"folder"` or `"item"`) properties.
+
+Example:
+```javascript
+var files = [
+    {id: 1, name: 'My Documents', kind: 'folder',
+    children: [
+      {id: 2, name: 'mydoc.txt', kind: 'item'},
+    ]},
+    {id: 3, name: 'Music', kind: 'folder',
+    children: [
+      {id: 4, name: 'psycho-killer.mp3', kind: 'item'}
+    ]}
+]
+
+var options = {
+        filesData : files,     // Array variable to be passed in
+        rowHeight : 35,         
+        paginate : false,       
+        showPaginate : false    
+    };
+```
+
+If you are inputting your data from a URL all you need to do is provide the path as a string into `filesData`.
 
 Example:
 ```javascript
@@ -23,7 +48,7 @@ var options = {
 ```
 
 ## Lazy Loading
-You can lazily fetch folder contents from a server by specifying the `lazyLoad` field.
+You can lazily fetch folder contents from a server by specifying the `lazyLoad` property.
 
 Example:
 ```javascript
