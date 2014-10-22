@@ -52,6 +52,16 @@ addcheck : function(item, file){
             return true; 
         },
 ```
+### resolve_upload_url
+*`resolve_upload_url : function(item)`: Allows the user to calculate the url of each individual row just before file add.
+
+Example:
+```javascript
+resolve_upload_url : function(item){
+            //item = item that is being added
+            return "/upload";
+        }
+```
 ### onadd
 * `onadd : function(item, response)`: After add happens, allows for additional functionality.
 
