@@ -17,7 +17,7 @@ Coming
 Coming
 
 ## Creating a New Grid
-To create a new grid in Treebeard, all you need to do is pass in a set of options into `Treebeard.run()` and it will populate into the specified div in your HTML.
+To create a new grid in Treebeard, all you need to do is pass in a set of options into `Treebeard.run()` and it will populate into the specified div in your HTML. Please view our [(3) Options](https://github.com/caneruguz/treebeard/wiki/(3)-Options) page for detailed explanations of the options we have to offer.
 
 Example:
 ```html
