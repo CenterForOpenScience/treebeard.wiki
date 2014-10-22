@@ -5,14 +5,28 @@
 <a href = "https://github.com/caneruguz/treebeard/wiki/home">FAQ</a>
 </p>
 <p>
-<a href = "https://github.com/caneruguz/treebeard/wiki/(1)-Introduction-&-Overview">Introduction & Overview</a>
+<a href = "https://github.com/caneruguz/treebeard/wiki/Introduction-&-Overview">Introduction & Overview</a>
 </p>
 <p>
-<a href = "https://github.com/caneruguz/treebeard/wiki/(2)-Quickstart">Quickstart</a>
+<a href = "https://github.com/caneruguz/treebeard/wiki/Quickstart">Quickstart</a>
 </p>
 <p>
-<a href = "https://github.com/caneruguz/treebeard/wiki/(3)-Options">Options</a>
+<a href = "https://github.com/caneruguz/treebeard/wiki/Options">Options</a>
 </p>
+<ul>
+<li>
+<a href = "https://github.com/caneruguz/treebeard/wiki/divID">divID</a>
+</li>
+<li>
+<a href = "https://github.com/caneruguz/treebeard/wiki/rowHeight">rowHeight</a>
+</li>
+<li>
+<a href = "https://github.com/caneruguz/treebeard/wiki/showTotal">showTotal</a>
+</li>
+<li>
+<a href = "https://github.com/caneruguz/treebeard/wiki/showTotal">paginate</a>
+</li>
+</ul>
 <p>
 <a href = "https://github.com/caneruguz/treebeard/wiki/(4)-Rows-&-Columns">Rows & Columns</a>
 </p>
