@@ -6,6 +6,8 @@ Example:
 ```javascript
 deletecheck : function(){
             // this = item to be deleted.
+            //returns true or false
+            return true; 
         }
 ```
 ### ondelete
