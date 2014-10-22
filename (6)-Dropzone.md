@@ -1,4 +1,13 @@
 ## Dropzone Properties
+
+#### what is dropzone? 
+
+
+Turn it on:
+
+uploads : true
+
+
 Dropzone specific properties are also available in Treebeard if the `uploads` property is set to `true`.
 
 Example:
