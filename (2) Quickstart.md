@@ -17,6 +17,44 @@ Coming
 Coming
 
 ## Creating a New Grid
-TODO
+```html
+<div id ="myGrid"></div>
+
+<script>
+var myGridOptions = {
+            divID : 'myGrid',
+            rowHeight : 35,
+            showTotal : 15,
+            paginate : false,
+}
+
+Treebeard.run(myGridOptions);
+
+</script>
+```
 ## Adding Data
-TODO
+The options include the `filesData` property which can take either an array you made yourself.
+
+When you are inputting your data as an array of objects, it must have the `id`, `name`, and  `kind`(either `"folder"` or `"item"`) properties.
+
+Example:
+```javascript
+var files = [
+    {id: 1, name: 'My Documents', kind: 'folder',
+    children: [
+      {id: 2, name: 'mydoc.txt', kind: 'item'},
+    ]},
+    {id: 3, name: 'Music', kind: 'folder',
+    children: [
+      {id: 4, name: 'psycho-killer.mp3', kind: 'item'}
+    ]}
+]
+
+var options = {
+        divID : "myGrid",
+        filesData : files,     // Array variable to be passed in
+        rowHeight : 35,         
+        paginate : false,       
+        showPaginate : false    
+    };
+```
