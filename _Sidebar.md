@@ -68,19 +68,7 @@
 </li>
 
 <li>
-<a href = "https://github.com/caneruguz/treebeard/wiki/(4)-Rows-&-Columns">Rows & Columns</a>
-</li>
-
-<li>
-<a href = "https://github.com/caneruguz/treebeard/wiki/(5)-Callback-Options">Callback Options</a>
-</li>
-
-<li>
-<a href = "https://github.com/caneruguz/treebeard/wiki/(6)-Dropzone">Dropzone</a>
-</li>
-
-<li>
-<a href = "https://github.com/caneruguz/treebeard/wiki/(7)-Styling-the-Grid">Styling the Grid</a>
+<a href = "https://github.com/caneruguz/treebeard/wiki/Styling-the-Grid">Styling the Grid</a>
 </li>
 
 <li>
