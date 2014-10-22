@@ -64,3 +64,9 @@ var options = {
         showPaginate : false    
     };
 ```
+
+## Dependencies
+
+Treebeard requires jquery and jquery UI. If you aren't already using these here;s where you can add them: 
+
+Treebeard also relies on font-aweome icons, but these are not hard dependencies as you can replace how icons are shown. 
