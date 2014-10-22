@@ -84,10 +84,6 @@
 </li>
 
 <li>
-<a href = "https://github.com/caneruguz/treebeard/wiki/(8)-Full-Example">Full Example</a>
-</li>
-
-<li>
 <a href = "https://github.com/caneruguz/treebeard/wiki/home">FAQ</a>
 </li>
 
