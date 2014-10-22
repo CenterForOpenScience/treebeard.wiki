@@ -53,7 +53,7 @@ addcheck : function(item, file){
         },
 ```
 ### resolve_upload_url
-*`resolve_upload_url : function(item)`: Allows the user to calculate the url of each individual row just before file add.
+* `resolve_upload_url : function(item)`: Allows the user to calculate the url of each individual row just before file add.
 
 Example:
 ```javascript
