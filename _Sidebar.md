@@ -12,7 +12,6 @@
 </p>
 <p>
 <a href = "https://github.com/caneruguz/treebeard/wiki/Options">Options</a>
-</p>
 <ul>
 <li>
 <a href = "https://github.com/caneruguz/treebeard/wiki/divID">divID</a>
@@ -27,6 +26,7 @@
 <a href = "https://github.com/caneruguz/treebeard/wiki/showTotal">paginate</a>
 </li>
 </ul>
+</p>
 <p>
 <a href = "https://github.com/caneruguz/treebeard/wiki/(4)-Rows-&-Columns">Rows & Columns</a>
 </p>
