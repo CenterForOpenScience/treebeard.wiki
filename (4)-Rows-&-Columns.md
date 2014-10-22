@@ -70,3 +70,28 @@ var options = {
             ]
         }
 ```
+
+If you want to add customized icons to your columns you can use the `resolve_icon` property. However, these functions must return a Mithril object.
+
+Example:
+```javascript
+var options = {
+            ...
+            columns : [
+                {
+                    title: "Custom Column",
+                    width : "100%",
+                    data : "custom",
+                    sort : true,
+                    resolve_icon : function(item){     // Return a mithril m() object with the icon. Here the user can interject and add their own icons
+                                       console.log(item);
+                                           if(item.data.icon){
+                                               return m("i.fa."+item.icon, " ");
+                                           } else {
+                                               return m("i.fa.fa-file ");
+                                           }
+                                   },
+                }
+            ]
+        }
+```
