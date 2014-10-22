@@ -1,19 +1,16 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/caneruguz/treebeard/master/dist/treebeard.png" alt="Treebeard Logo"/>
 
-<p>
-<a href = "https://github.com/caneruguz/treebeard/wiki/home">FAQ</a>
-</p>
-
-<p>
+<ul>
+<li>
 <a href = "https://github.com/caneruguz/treebeard/wiki/Introduction-&-Overview">Introduction & Overview</a>
-</p>
+</li>
 
-<p>
+<li>
 <a href = "https://github.com/caneruguz/treebeard/wiki/Quickstart">Quickstart</a>
-</p>
+</li>
 
-<br>
+<li>
 <a href = "https://github.com/caneruguz/treebeard/wiki/Options">Options</a>
 <ul>
 <li>
@@ -29,23 +26,30 @@
 <a href = "https://github.com/caneruguz/treebeard/wiki/showTotal">paginate</a>
 </li>
 </ul>
+</li>
 
-<p>
+<li>
 <a href = "https://github.com/caneruguz/treebeard/wiki/(4)-Rows-&-Columns">Rows & Columns</a>
-</p>
+</li>
 
-<p>
+<li>
 <a href = "https://github.com/caneruguz/treebeard/wiki/(5)-Callback-Options">Callback Options</a>
-</p>
+</li>
 
-<p>
+<li>
 <a href = "https://github.com/caneruguz/treebeard/wiki/(6)-Dropzone">Dropzone</a>
-</p>
+</li>
 
-<p>
+<li>
 <a href = "https://github.com/caneruguz/treebeard/wiki/(7)-Styling-the-Grid">Styling the Grid</a>
-</p>
+</li>
 
-<p>
+<li>
 <a href = "https://github.com/caneruguz/treebeard/wiki/(8)-Full-Example">Full Example</a>
-</p>
+</li>
+
+<li>
+<a href = "https://github.com/caneruguz/treebeard/wiki/home">FAQ</a>
+</li>
+
+</ul>
