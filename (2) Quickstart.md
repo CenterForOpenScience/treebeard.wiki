@@ -17,20 +17,25 @@ Coming
 Coming
 
 ## Creating a New Grid
+To create a new grid in Treebeard, all you need to do is pass in a set of options into `Treebeard.run()` and it will populate into the specified div in your HTML.
+
+Example:
 ```html
-<div id ="myGrid"></div>
+<html>
+    <div id ="myGrid"></div>
 
-<script>
-var myGridOptions = {
-            divID : 'myGrid',
-            rowHeight : 35,
-            showTotal : 15,
-            paginate : false,
-}
+    <script>
+        var myGridOptions = {
+                divID : 'myGrid',
+                rowHeight : 35,
+                showTotal : 15,
+                paginate : false,
+        }
 
-Treebeard.run(myGridOptions);
+    Treebeard.run(myGridOptions);
 
-</script>
+    </script>
+</html>
 ```
 ## Adding Data
 The options include the `filesData` property which can take either an array you made yourself.
