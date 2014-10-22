@@ -11,7 +11,7 @@
 <a href = "https://github.com/caneruguz/treebeard/wiki/(2)-Quickstart">Quickstart</a>
 </p>
 <p>
-<a href = "https://github.com/caneruguz/treebeard/wiki/(3)-Options)">Options</a>
+<a href = "https://github.com/caneruguz/treebeard/wiki/(3)-Options">Options</a>
 </p>
 <p>
 <a href = "https://github.com/caneruguz/treebeard/wiki/(4)-Rows-&-Columns">Rows & Columns</a>
