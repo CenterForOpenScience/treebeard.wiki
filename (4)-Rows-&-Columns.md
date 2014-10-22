@@ -22,7 +22,7 @@ var options = {
         }
 ```
 
-## Using Preferred Schemas
+## Using Predefined Schemas
 Treebeard comes with a few predefined schemas that can be activated with these properties:
 * `folderIcons`: When set to `true` folder icons, file icons, and a open/close toggle button will be appended to the respective column
 * `actionIcons`: When set to `true` action icons including adding a row, deleting a row, and information of a row will populate all rows of the respective column
