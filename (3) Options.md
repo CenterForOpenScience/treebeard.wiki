@@ -4,7 +4,9 @@ All customization of the grid is controlled by the options variable that is pass
 Example:
 ```javascript
 var options = {
-        divID : 'myGrid',       // Div ID of where your grid will be placed
+       // Div ID of where your grid will be placed
+        divID : 'myGrid',       
+        
         rowHeight : 35,         // Pixel height of the rows
         paginate : false,       // Whether the applet starts with pagination or not.
         showPaginate : false    // Show the buttons that allow users to switch between scroll and paginate.
