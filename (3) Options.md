@@ -18,6 +18,7 @@ If you are inputting your data from a URL all you need to do is provide the path
 Example:
 ```javascript
 var options = {
+        divID : 'myGrid',
         filesData : "/path/to/data",     // Path to an external JSON file
         rowHeight : 35,         
         paginate : false,       
@@ -31,6 +32,7 @@ You can lazily fetch folder contents from a server by specifying the `lazyLoad` 
 Example:
 ```javascript
 var options = {
+        divID : 'myGrid',
         filesData : "/path/to/data",
         rowHeight : 35,         
         paginate : false,       
