@@ -34,11 +34,12 @@ You can lazily fetch folder contents from a server by specifying the `lazyLoad` 
 Example:
 ```javascript
 var options = {
-        divID : 'myGrid',
-        filesData : "/path/to/data",
-        rowHeight : 35,         
-        paginate : false,       
-        showPaginate : false,
-        lazyLoad : true          // If true should not load the sub contents of unopen files.
+        //...
+
+        // If true should not load the sub contents of unopen files.       
+        lazyLoad : true          
+
+        //...
+
     };
 ```
