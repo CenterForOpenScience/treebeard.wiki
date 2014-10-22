@@ -3,9 +3,12 @@ Dropzone specific properties are also available in Treebeard if the `uploads` pr
 
 Example:
 ```javascript
- dropzone : {            // All dropzone options.
-            url: "http://www.torrentplease.com/dropzone.php",  // Users provide single URL, if they need to generate url dynamicaly they can use the events.
-            drop: function(item, event){     // An example dropzone event to override.
+var options = {
+    ...
+    uploads : true,
+    dropzone : {            // All dropzone options.
+        url: "http://www.torrentplease.com/dropzone.php",  // Users provide single URL, if they need to generate url dynamicaly they can use the events.
+        drop: function(item, event){     // An example dropzone event to override.
                 // this = dropzone object
                 // item = item in the tree
                 // event = event
