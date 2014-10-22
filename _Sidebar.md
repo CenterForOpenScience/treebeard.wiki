@@ -13,8 +13,8 @@
 <a href = "https://github.com/caneruguz/treebeard/wiki/Quickstart">Quickstart</a>
 </p>
 
-<a href = "https://github.com/caneruguz/treebeard/wiki/Options">Options</a>
 <br>
+<a href = "https://github.com/caneruguz/treebeard/wiki/Options">Options</a>
 <ul>
 <li>
 <a href = "https://github.com/caneruguz/treebeard/wiki/divID">divID</a>
