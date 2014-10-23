@@ -9,7 +9,8 @@ Include JQuery, Mithril, and Treebeard
 <script src="path/to/treebeard.js"></script>
 ```
 ### AMD/CommonJS
-Coming
+Treebeard comes with a wrapper that is suitable for AMD modules, Node.js style require or no module (just as global variable). 
+
 
 ### Install with Bower
 Treebeard is now on bower. You can install from the command line and save as a dependency of your project:
