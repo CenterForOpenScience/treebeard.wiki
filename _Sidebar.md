@@ -38,6 +38,12 @@
 <a href = "https://github.com/caneruguz/treebeard/wiki/columns">columns</a>
 </li>
 <li>
+<a href = "https://github.com/caneruguz/treebeard/wiki/onfilterreset">onfilter</a>
+</li>
+<li>
+<a href = "https://github.com/caneruguz/treebeard/wiki/onfilterreset">onfilterreset</a>
+</li>
+<li>
 <a href = "https://github.com/caneruguz/treebeard/wiki/deletecheck">deletecheck</a>
 </li>
 <li>
