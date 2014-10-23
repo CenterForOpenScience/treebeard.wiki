@@ -1,5 +1,3 @@
-# FAQ
-
 #### I'm not seeing any icons
 
 This might be because you don't have font-awesome installed. Include font-awesome CSS in your file and try again. 
