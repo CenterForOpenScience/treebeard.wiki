@@ -3,7 +3,7 @@
 
 <ul>
 <li>
-<a href = "https://github.com/caneruguz/treebeard/wiki/Introduction-&-Overview">Introduction & Overview</a>
+<a href = "https://github.com/caneruguz/treebeard/wiki/">Introduction & Overview</a>
 </li>
 
 <li>
