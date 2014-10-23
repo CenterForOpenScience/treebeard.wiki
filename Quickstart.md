@@ -70,6 +70,11 @@ var options = {
 
 ## Dependencies
 
-Treebeard requires jquery and jquery UI. If you aren't already using these here;s where you can add them: 
+Treebeard requires jquery and jquery UI. If you aren't already using these here's where you can add them: 
 
-Treebeard also relies on font-aweome icons, but these are not hard dependencies as you can replace how icons are shown. 
+* Jquery : http://jquery.com/
+* Jquery UI : http://jqueryui.com/
+
+Treebeard also relies on font-aweome icons, but these are not hard dependencies as you can replace how icons are shown. If you are already using font-awesome you don't need to do anything else. If not download and place the font files and font css to any location on your project (as long as the page that runs treebeard has the css loaded it will work)
+
+http://fortawesome.github.io/Font-Awesome/ 
