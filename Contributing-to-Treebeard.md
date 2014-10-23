@@ -9,7 +9,7 @@ If you would like to add to Treebeard fork the project, make your changes and re
 - Fully write out blocks, including if blocks.
 - Don't go over 120 characters per line, except for comments 
    
-
+Some good guidelines for writing javascript code can be found here: https://github.com/felixge/node-style-guide
 
 ### Components 
 
