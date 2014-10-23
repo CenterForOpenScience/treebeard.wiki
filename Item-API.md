@@ -25,7 +25,7 @@ In this case both `to` and `from` are instances of the Item class.
             open: true
             parentID: 0
         }
-````
+```
 
 
 #### Finding Related Items
@@ -33,37 +33,53 @@ Treebeard provides methods to find related Items from the item you are given.
 
 **Next sibling**
 
+```javascript
     var next = item.next(); 
+```
 
 **Previous Sibling**
 
+```javascript
     var previous = item.prev();
+```
 
-**Immediate Child by ID **
+**Immediate Child by ID**
 
+```javascript
     var child = item.child(42);
+```
 
 **Parent**
 
+```javascript
     var parent = item.parent(); 
+```
 
 #### Item Operations
 
 **Add item**
 
+```javascript
     var myItem = new Item(myData);
     item.add(myItem)
+```
 
 **Delete Item**
 
+```javascript
     item.remove_self();
+```
 
 **Delete Child By ID**
 
+```javascript
     item.remove_child(42);
+```
 
 **Move item underneath another item**
    
+```javascript
     // called form the item to be moved
     // moves the item to underneath item id 42
     item.move(42)
+```
