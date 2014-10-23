@@ -12,7 +12,9 @@ Include JQuery, Mithril, and Treebeard
 Coming
 
 ### Install with Bower
-Coming
+Treebeard is now on bower. You can install from the command line and save as a dependency of your project:
+
+    bower install treebeard --save
 
 ### CDN
 Coming
