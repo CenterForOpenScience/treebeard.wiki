@@ -9,7 +9,7 @@ st by adjusting a set of options. Afterwards just pass in these set of options i
 3. **Default Themes** : To provide users a set theme to use if they do not want to design one from scratch
 
 ## Why Treebeard?
-1. Many current hierarchical grid implementations can become very slow if a large number of files are being displayed, but Treebeard can easily load 50,000+ files without it affecting processing speeds.
+1. Many current hierarchical grid implementations can become very slow if a large number of files are being displayed, but Treebeard can easily load thousands of files without it affecting processing speeds. Because Treebeards uses view optimizations, whether the data is 500 rows or 200,000; interaction speeds will not change. 
 2. The process of creating a tree is very straightforward to users of any level of experience.
-3. A Treebeard grid can be as simple or complex as the user sees fit.
+3. A Treebeard grid can be extended easily to include custom events, and almost any part of the display can be adjusted.
 4. Users have access to the Treebeard CSS classes so they can easily create new themes
