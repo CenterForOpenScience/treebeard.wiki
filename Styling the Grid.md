@@ -11,3 +11,5 @@
 * `.tb-sort-active`: Show sort buttons
 * `.tb-h-success` : highlight color for success
 * `.tb-h-error` : highlight color for errors
+* `.tb-odd` : styling for odd rows
+* `.tb-even` : styling of even rows
