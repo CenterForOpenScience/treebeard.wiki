@@ -76,7 +76,7 @@
 </li>
 
 <li>
-<a href = "https://github.com/caneruguz/treebeard/wiki/home">FAQ</a>
+<a href = "https://github.com/caneruguz/treebeard/wiki/faq">FAQ</a>
 </li>
 
 </ul>
