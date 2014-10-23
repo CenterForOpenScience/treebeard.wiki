@@ -72,7 +72,7 @@
 </li>
 
 <li>
-<a href = "https://github.com/caneruguz/treebeard/wiki/Treebeard-API">Item API</a>
+<a href = "https://github.com/caneruguz/treebeard/wiki/Treebeard-API">Treebeard API</a>
 </li>
 
 <li>
