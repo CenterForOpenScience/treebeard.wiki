@@ -1,3 +1,3 @@
 | Option  | Explanation |
 | ------------- | ------------- |
-| function  | When row is added successfully  |
+| function  | When row is created successfully  |
