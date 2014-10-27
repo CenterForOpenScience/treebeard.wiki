@@ -1,4 +1,6 @@
-
+| Object  | Explanation |
+| ------------- | ------------- |
+| function  | Fires on keyup when filter text is changed |
 
 ```javascript 
             onfilter : function(filterText){   // Fires on keyup when filter text is changed.
