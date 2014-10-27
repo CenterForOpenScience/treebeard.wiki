@@ -38,6 +38,15 @@
 <a href = "https://github.com/caneruguz/treebeard/wiki/columns">columns</a>
 </li>
 <li>
+<a href = "https://github.com/caneruguz/treebeard/wiki/showFilter">showFilter</a>
+</li>
+<li>
+<a href = "https://github.com/caneruguz/treebeard/wiki/title">title</a>
+</li>
+<li>
+<a href = "https://github.com/caneruguz/treebeard/wiki/allowMove">allowMove</a>
+</li>
+<li>
 <a href = "https://github.com/caneruguz/treebeard/wiki/onfilter">onfilter</a>
 </li>
 <li>
