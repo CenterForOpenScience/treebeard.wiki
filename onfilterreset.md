@@ -1,4 +1,6 @@
-
+| Option | Explanation |
+| ------------- | ------------- |
+| function  | Fires when filter text is cleared  |
 
 ```javascript
             onfilterreset : function(filterText){   // Fires when filter text is cleared.
