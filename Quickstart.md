@@ -21,7 +21,7 @@ Treebeard is now on bower. You can install from the command line and save as a d
 Coming
 
 ## Creating a New Grid
-To create a new grid in Treebeard, all you need to do is pass in a set of options into `Treebeard.run()` and it will populate into the specified div in your HTML. Please view our [(3) Options](https://github.com/caneruguz/treebeard/wiki/(3)-Options) page for detailed explanations of the options we have to offer.
+To create a new grid in Treebeard, all you need to do is pass in a set of options into `Treebeard.run()` and it will populate into the specified div in your HTML. Please view our [Options](https://github.com/caneruguz/treebeard/wiki/Options) page for further explanations of the options we have to offer.
 
 Example:
 ```html
