@@ -1,3 +1,3 @@
 | Option  | Explanation |
 | ------------- | ------------- |
-| Boolean  | Turn moving on or off  |
+| boolean  | Turn moving on or off  |
