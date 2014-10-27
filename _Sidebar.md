@@ -71,6 +71,9 @@
 <a href = "https://github.com/caneruguz/treebeard/wiki/onmove">onmove</a>
 </li>
 <li>
+<a href = "https://github.com/caneruguz/treebeard/wiki/movefail">movefail</a>
+</li>
+<li>
 <a href = "https://github.com/caneruguz/treebeard/wiki/addcheck">addcheck</a>
 </li>
 <li>
