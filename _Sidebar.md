@@ -53,6 +53,12 @@
 <a href = "https://github.com/caneruguz/treebeard/wiki/onfilterreset">onfilterreset</a>
 </li>
 <li>
+<a href = "https://github.com/caneruguz/treebeard/wiki/createcheck">createcheck</a>
+</li>
+<li>
+<a href = "https://github.com/caneruguz/treebeard/wiki/oncreate">oncreate</a>
+</li>
+<li>
 <a href = "https://github.com/caneruguz/treebeard/wiki/deletecheck">deletecheck</a>
 </li>
 <li>
