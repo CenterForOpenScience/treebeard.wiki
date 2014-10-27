@@ -29,7 +29,7 @@
 <a href = "https://github.com/caneruguz/treebeard/wiki/paginate">paginate</a>
 </li>
 <li>
-<a href = "https://github.com/caneruguz/treebeard/wiki/lazyLoad">lazyLoad</a>
+<a href = "https://github.com/caneruguz/treebeard/wiki/paginateToggle"> paginateToggle </a>
 </li>
 <li>
 <a href = "https://github.com/caneruguz/treebeard/wiki/uploads">uploads</a>
