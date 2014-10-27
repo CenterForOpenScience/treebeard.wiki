@@ -38,7 +38,7 @@
 <a href = "https://github.com/caneruguz/treebeard/wiki/columns">columns</a>
 </li>
 <li>
-<a href = "https://github.com/caneruguz/treebeard/wiki/onfilterreset">onfilter</a>
+<a href = "https://github.com/caneruguz/treebeard/wiki/onfilter">onfilter</a>
 </li>
 <li>
 <a href = "https://github.com/caneruguz/treebeard/wiki/onfilterreset">onfilterreset</a>
