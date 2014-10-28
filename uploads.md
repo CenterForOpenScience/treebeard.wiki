@@ -1,6 +1,6 @@
 | Option | Explanation |
 | ------------- | ------------- |
-| boolean  | Turns dropzone on/off  |
+| boolean  | Determines whether to turn dropzone on/off. If false the dropzone option will be overridden.  |
 
 ###Example:
 ```javascript
