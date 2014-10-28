@@ -12,17 +12,12 @@
 var options = {
     ...
     resolveIcon : function (item) {
-                try {
-                    if (item.kind === "folder") {
-                        if (item.data.open){
-                            return m("i.fa.fa-folder-open-o", " ");
-                        }
-                        return m("i.fa.fa-folder-o", " ");
+                if (item.kind === "folder") {
+                    if (item.data.open){
+                        return m("i.fa.fa-folder-open-o", " ");
                     }
-                } catch (e) {
-                    window.console.log("Item", item, "e", e);
+                    return m("i.fa.fa-folder-o", " ");
                 }
-
                 if (item.data.icon) {
                     return m("i.fa." + item.data.icon, " ");
                 }
