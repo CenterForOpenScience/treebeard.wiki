@@ -2,15 +2,15 @@
 | ------------- | ------------- |
 | Array  | Defines columns based on data  |
 
-| Table Options | Explanation |
-| ------------- | ------------- |
-| title <br> (String) | Title of the column |
-| width <br> (int) | Percentage width of the column relative of the grid itself|
-| data <br> (String) | The attribute from your Array/JSON file that the information for this column is populated with |
-| sort <br> (Boolean) | Determines whether sorting is shown for this column |
-| sortType <br> (String) | Determines what this column is sort by |
-| folderIcons <br> (Boolean) | Pre-set folder icons that can be used for your implementation of the grid |
-| custom <br> (function) | Custom functions that can be applied to this column, a Mithril object must be returned |
+| Table Options |Type| Explanation |
+| ------------- | ------------- | ------------- |
+| **title** | String | Title of the column |
+| **width** | int | Percentage width of the column relative of the grid itself|
+| **data** | String | The attribute from your Array/JSON file that the information for this column is populated with |
+| **sort** | Boolean | Determines whether sorting is shown for this column |
+| **sortType** | String | Determines what this column is sort by |
+| **folderIcons** | Boolean | Pre-set folder icons that can be used for your implementation of the grid |
+| **custom** | function | Custom functions that can be applied to this column, a Mithril object must be returned |
 
 ###Example:
 ```javascript
