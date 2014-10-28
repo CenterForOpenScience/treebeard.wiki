@@ -1,6 +1,6 @@
 | Object  | Explanation |
 | ------------- | ------------- |
-| function  | Fires on keyup when filter text is changed |
+| function  | Fires a function on keyup when filter text is changed |
 
 | Parameters  |Type| Explanation |
 | ------------- | ------------- | ------------- |
