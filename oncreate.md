@@ -2,7 +2,7 @@
 | ------------- | ------------- |
 | function  | A function that is executed when a row is created successfully  |
 
-| Optional Available Parameters  |Type| Explanation |
+| Parameters  |Type| Explanation |
 | ------------- | ------------- | ------------- |
 | this |Object| treebeard object |
 | item |Object| Item to be added |
