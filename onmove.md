@@ -1,8 +1,8 @@
 | Option | Explanation |
 | ------------- | ------------- |
-| function  | After move happens  |
+| function  | A function is called after a move happens  |
 
-| Optional Available Parameters  |Type| Explanation |
+| Parameters  |Type| Explanation |
 | ------------- | ------------- | ------------- |
 | this |Object| treebeard object |
 | from |Object| item that is being moved |
@@ -13,7 +13,10 @@
 var options ={
     ...
     onmove : function (to, from) {
-                 window.console.log("onmove: to", to, "from", from);
+                if (to.children && from.kind == "folder"){
+                    alert("New folder to add to the pile");
+                } 
+                window.console.log("onmove: to", to, "from", from);
             },
     ...
 }
