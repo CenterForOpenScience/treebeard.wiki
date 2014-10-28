@@ -1,6 +1,8 @@
+Determines if there should be a title for the entire Table or not. 
+
 | Option | Explanation |
 | ------------- | ------------- |
-| boolean  | Determines if there is a title or not |
+| boolean  | false will not show any title. |
 | String  | String of the title of the grid  |
 | function  | A function that returns a string  |
 
