@@ -1,8 +1,8 @@
 | Option  | Explanation |
 | ------------- | ------------- |
-| function | When row is deleted successfully  |
+| function | A function is called when a row is deleted successfully  |
 
-| Optional Available Parameters  |Type| Explanation |
+| Parameters  |Type| Explanation |
 | ------------- | ------------- | ------------- |
 | this |Object| treebeard object |
 | item |Object| a shallow copy of the item deleted, not a reference to the actual item |
@@ -11,7 +11,11 @@
 ```javascript
 var options ={
     ...
-    ondelete : function("ondelete", this){},
+    ondelete : function(item){
+        if (item.kind == "folder" && item.children){
+            alert("Oh no! You deleted a parent and all its children! How could you!?");
+        }
+    },
     ...
 }
 ```
