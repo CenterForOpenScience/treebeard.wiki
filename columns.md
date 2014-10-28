@@ -6,7 +6,8 @@
 | ------------- | ------------- | ------------- |
 | **title** | String | Title of the column |
 | **width** | int | Percentage width of the column relative of the grid itself|
-| **data** | String | The attribute from your Array/JSON file that the information for this column is populated with |
+| **data** | String | The attribute from your Array/JSON file that the information for this column is populated with 
+| **filter** | Boolean | Whether this column should be included while filtering |
 | **sort** | Boolean | Determines whether sorting is shown for this column |
 | **sortType** | String | Determines what this column is sort by |
 | **folderIcons** | Boolean | Pre-set folder icons that can be used for your implementation of the grid |
@@ -23,6 +24,7 @@ var options ={
             data : "title",
             sort : true,
             sortType : "text",
+            filter : true,
             folderIcons : true
         },
         {
