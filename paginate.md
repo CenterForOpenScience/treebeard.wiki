@@ -1,6 +1,6 @@
 | Option | Explanation |
 | ------------- | ------------- |
-| boolean  | Whether the applet starts with pagination or not  |
+| Boolean  | Whether the applet starts with pagination or not  |
 
 ###Example:
 ```javascript
