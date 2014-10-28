@@ -31,3 +31,5 @@ var options ={
     ...
 }
 ```
+
+> NOTE: your path has to be a full and valid url with http/https. 
