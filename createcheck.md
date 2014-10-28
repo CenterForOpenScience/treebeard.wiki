@@ -1,12 +1,21 @@
 | Option  | Explanation |
 | ------------- | ------------- |
-| boolean | When user attempts to create a row, allows for checking permissions etc.  |
+| function | When user attempts to create a row, allows for checking permissions etc. Returns a boolean. |
+
+| Optional Available Parameters  |Type| Explanation |
+| ------------- | ------------- | ------------- |
+| this |Object| treebeard object |
+| item |Object| Item to be added.  raw item, not _item object |
+| parent |Object| parent to be added to = _item object |
 
 ###Example:
 ```javascript
 var options ={
     ...
-    createcheck : false,
+    createcheck : function (item, parent){
+                      window.console.log("oncreate", this, item, parent); 
+                      return true;
+    },
     ...
 }
 ```
