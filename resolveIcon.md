@@ -7,6 +7,7 @@
 | this |Object| treebeard object |
 | item |Object| item aced on |
 
+### Example:
 ```javascript
 var options = {
     ...
