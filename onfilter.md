@@ -2,7 +2,7 @@
 | ------------- | ------------- |
 | function  | Fires on keyup when filter text is changed |
 
-| Optional Available Parameters  |Type| Explanation |
+| Parameters  |Type| Explanation |
 | ------------- | ------------- | ------------- |
 | this |Object| treebeard object |
 | filterText |String| the value of the filtertext input box |
@@ -12,7 +12,12 @@
 var options ={
     ...
     onfilter : function(filterText){
-        console.log("on filter: this", this, 'filterText', filterText);
+        if(filterText === " "){
+            alert("Please enter a valid String");
+        } 
+        else {
+            console.log("on filter: this", this, 'filterText', filterText);
+        }
     },
     ...
 }
