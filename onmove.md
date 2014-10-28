@@ -16,7 +16,9 @@ var options ={
                 if (to.children && from.kind == "folder"){
                     alert("New folder to add to the pile");
                 } 
-                window.console.log("onmove: to", to, "from", from);
+                else{
+                    window.console.log("onmove: to", to, "from", from);
+                }
             },
     ...
 }
