@@ -13,7 +13,7 @@
 var options ={
     ...
     onselectrow : function (row, event) {
-        alert("This is the data of this row!", row.data);
+        alert("This is the definition data of this row!", row.data.definition);
     },
     ...
 }
