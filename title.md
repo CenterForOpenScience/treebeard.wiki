@@ -4,7 +4,7 @@ Determines if there should be a title for the entire Table or not.
 | ------------- | ------------- |
 | boolean  | false will not show any title. |
 | String  | String of the title of the grid  |
-| function  | A function that returns a string  |
+| function  | A function that returns a string of the title of the grid |
 
 ###Boolean Example:
 ```javascript
