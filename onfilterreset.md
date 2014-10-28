@@ -2,6 +2,11 @@
 | ------------- | ------------- |
 | function  | Fires when filter text is cleared  |
 
+| Optional Available Parameters  |Type| Explanation |
+| ------------- | ------------- | ------------- |
+| this |Object| treebeard object |
+| filterText |String| the value of the filtertext input box |
+
 ###Example:
 ```javascript
 var options = {
