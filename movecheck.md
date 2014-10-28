@@ -1,8 +1,8 @@
 | Option  | Explanation |
 | ------------- | ------------- |
-| function | This method gives the users an option to do checks and define their return  |
+| function | This method gives the users an option to do checks during a move event. Returns a boolean.  |
 
-| Optional Available Parameters  |Type| Explanation |
+| Parameters  |Type| Explanation |
 | ------------- | ------------- | ------------- |
 | this |Object| treebeard object |
 | from |Object| item that is being moved |
@@ -13,7 +13,9 @@
 var options ={
     ...
     movecheck : function (to, from) {
-                    window.console.log("onmove: to", to, "from", from);
+                    if(to.kind == "folder" && from.kind == "folder"){
+                        alert("Folders in folders in folders in folders...");
+                    }
                 }
     ...
 }
