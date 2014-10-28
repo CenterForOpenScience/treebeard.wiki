@@ -1,12 +1,22 @@
 | Option  | Explanation |
 | ------------- | ------------- |
-| boolean | This method gives the users an option to do checks and define their return on failures  |
+| boolean | This method gives the users an option to do checks and define their return on failures, returns a boolean  |
 
+| Parameters  |Type| Explanation |
+| ------------- | ------------- | ------------- |
+| this | Object | treebeard object |
+| from |Object| item that is being moved |
+| to |Object| the target location |
 ###Example:
 ```javascript
 var options ={
     ...
-    movefail : true,
+     movefail : function (to, from) { 
+                if (isInArray(from, to.children)){
+                    alert("One does not simply move into children folders.");
+                    return true;
+                }
+            },
     ...
 }
 ```
