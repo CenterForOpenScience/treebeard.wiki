@@ -1,6 +1,6 @@
 | Option | Explanation |
 | ------------- | ------------- |
-| boolean  | Determines whether the applet starts with pagination or not  |
+| boolean  | Determines whether the grid starts with pagination or not  |
 
 ###Example:
 ```javascript
