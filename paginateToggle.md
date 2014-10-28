@@ -1,6 +1,6 @@
 | Option | Explanation |
 | ------------- | ------------- |
-| boolean  | Show the buttons that allow users to switch between scroll and paginate  |
+| boolean  | Determines whether to show the buttons that allow users to switch between scroll and paginate  |
 
 ###Example:
 ```javascript
