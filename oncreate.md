@@ -1,6 +1,6 @@
 | Option  | Explanation |
 | ------------- | ------------- |
-| function  | When row is created successfully  |
+| function  | A function that is executed when a row is created successfully  |
 
 | Optional Available Parameters  |Type| Explanation |
 | ------------- | ------------- | ------------- |
@@ -12,7 +12,14 @@
 ```javascript
 var options ={
     ...
-    oncreate : function(){},
+     oncreate : function (item, parent) {  
+                if (item.kind == "folder" && parent.kind == "folder"){
+                    alert("You've place a folder into another folder");
+                }
+                else{
+                    window.console.log("oncreate", this, item, parent);
+                }
+            },
     ...
 }
 ```
