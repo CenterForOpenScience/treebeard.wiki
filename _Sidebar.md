@@ -88,6 +88,15 @@
 <li>
 <a href = "https://github.com/caneruguz/treebeard/wiki/dropzone">dropzone</a>
 </li>
+<li>
+<a href = "https://github.com/caneruguz/treebeard/wiki/resolveIcon">resolveIcon</a>
+</li>
+<li>
+<a href = "https://github.com/caneruguz/treebeard/wiki/resolveUploadUrl">resolveUploadUrl</a>
+</li>
+<li>
+<a href = "https://github.com/caneruguz/treebeard/wiki/resolveLazyloadUrl">resolveLazyloadUrl</a>
+</li>
 </ul>
 </li>
 
