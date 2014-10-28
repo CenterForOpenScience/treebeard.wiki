@@ -1,6 +1,6 @@
 | Option | Explanation |
 | ------------- | ------------- |
-| function | When a row is selected  |
+| function | A function is called when a row is selected  |
 
 | Parameters  |Type| Explanation |
 | ------------- | ------------- | ------------- |
@@ -13,7 +13,7 @@
 var options ={
     ...
     onselectrow : function (row, event) {
-        window.console.log("onselectrow", this, row, event);
+        alert("This is the data of this row!", row.data);
     },
     ...
 }
