@@ -13,6 +13,12 @@
 var options ={
     ...
     ontogglefolder : function (item, event) {
+        if(item.open){
+            alert("I'm opened!");
+        }
+        else{
+            alert("I'm closed...");
+        }
         window.console.log("ontogglefolder", this, item, event);
     },
     ...
