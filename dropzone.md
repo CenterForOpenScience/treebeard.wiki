@@ -23,4 +23,4 @@ var options ={
 }
 ```
 
-For a listing of all dropzone options please visit here: http://www.dropzonejs.com/#toc_6
+**For a listing of all dropzone options please visit here: http://www.dropzonejs.com/#toc_6**
