@@ -1,6 +1,9 @@
 ## Default CSS Classes
+
 * `#tb-tbody`: Table Body
 * `.tb-tbody-inner`: Table Inner Body
+#### Table Rows
+
 * `.tb-row-titles`: Titles of the Rows
 * `.td-title`: Titles column
 * `.tb-th`: Table Columns
