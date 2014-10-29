@@ -13,3 +13,7 @@
 * `.tb-h-error` : highlight color for errors
 * `.tb-odd` : styling for odd rows
 * `.tb-even` : styling of even rows
+
+#### Pagination
+* `.tb-pagination` : Div that wraps pagination
+* `.tb-pagination` : Div that wraps pagination
