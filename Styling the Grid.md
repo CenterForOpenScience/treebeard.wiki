@@ -16,4 +16,7 @@
 
 #### Pagination
 * `.tb-pagination` : Div that wraps pagination
-* `.tb-pagination` : Div that wraps pagination
+* `.tb-pagination-prev` : Previous button for pagination
+* `.tb-pagination-next` : Next button for pagination
+* `.tb-pagination-input` : Input box that allows page change
+* `.tb-pagination-span` : Span box that shows total pages. 
