@@ -38,6 +38,9 @@
 <a href = "https://github.com/caneruguz/treebeard/wiki/resolveRows">resolveRows</a>
 </li>
 <li>
+<a href = "https://github.com/caneruguz/treebeard/wiki/hoverClass">hoverClass</a>
+</li>
+<li>
 <a href = "https://github.com/caneruguz/treebeard/wiki/showFilter">showFilter</a>
 </li>
 <li>
