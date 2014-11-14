@@ -115,6 +115,14 @@
 </li>
 
 <li>
+<a href = "https://github.com/caneruguz/treebeard/wiki/Modal">Modal</a>
+</li>
+
+<li>
+<a href = "https://github.com/caneruguz/treebeard/wiki/Notify">Notify</a>
+</li>
+
+<li>
 <a href = "https://github.com/caneruguz/treebeard/wiki/Styling-the-Grid">Styling the Grid</a>
 </li>
 
