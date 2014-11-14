@@ -4,7 +4,7 @@
 
 | Parameters  |Type| Explanation |
 | ------------- | ------------- | ------------- |
-| this |Object| Treebeard object with access to public methods (API).  |
+| this |Object| Treebeard object with its public methods ([API](https://github.com/caneruguz/treebeard/wiki/Treebeard-API)) |
 | filterText |String| The value of the filtertext input box |
 
 ###Example: 
