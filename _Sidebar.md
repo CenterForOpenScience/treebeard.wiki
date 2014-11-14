@@ -23,9 +23,6 @@
 <a href = "https://github.com/caneruguz/treebeard/wiki/rowHeight">rowHeight</a>
 </li>
 <li>
-<a href = "https://github.com/caneruguz/treebeard/wiki/showTotal">showTotal</a>
-</li>
-<li>
 <a href = "https://github.com/caneruguz/treebeard/wiki/paginate">paginate</a>
 </li>
 <li>
