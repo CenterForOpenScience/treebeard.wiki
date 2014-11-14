@@ -1,6 +1,6 @@
 | Option  | Explanation |
 | ------------- | ------------- |
-| Array | A JSON array created in your Javascript|
+| Array | A javascript array that includes your data in the format shown below|
 | String  | The URL or path to an external JSON file|
 
 ###Array Example:
