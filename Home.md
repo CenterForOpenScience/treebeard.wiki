@@ -9,3 +9,6 @@ Treebeard is great for modeling file tree systems that can manage and organize f
 3. **Notifications and Modals** : Treebeard comes with its own row notification and internal modals that appear inside your Treebeard container. 
 4. **Extendable** : You can change almost any area of Treebeard and make it work for you with strong callback system without touching the source code.
 5. **Themeable** : Adjusting treebeard styles will allow you to completely change the look of treebeard. You can also use your own icons for files and folders.  
+
+## Installation
+Read up on how to install Treebeard at [Quickstart Page](https://github.com/caneruguz/treebeard/wiki/Quickstart):  
