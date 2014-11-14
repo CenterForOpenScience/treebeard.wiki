@@ -32,4 +32,5 @@ var options ={
 }
 ```
 
-> NOTE: your path has to be a full and valid url with http/https. 
+## Notes
+- You can define the path in any way you like, but Treebeard does not validate URLs to allow for flexibility so make sure your URL works. 
