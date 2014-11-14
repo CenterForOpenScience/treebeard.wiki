@@ -4,14 +4,15 @@
 
 | Parameters  |Type| Explanation |
 | ------------- | ------------- | ------------- |
-| this |Object| treebeard object |
-| filterText |String| the value of the filtertext input box |
+| this |Object| Treebeard object with access to public methods (API).  |
+| filterText |String| The value of the filtertext input box |
 
 ###Example: 
 ```javascript 
 var options ={
     ...
     onfilter : function(filterText){
+        // this == Treebeard object with access to public methods (API). 
         if(filterText === " "){
             alert("Please enter a valid String");
         } 
