@@ -32,7 +32,10 @@
 <a href = "https://github.com/caneruguz/treebeard/wiki/uploads">uploads</a>
 </li>
 <li>
-<a href = "https://github.com/caneruguz/treebeard/wiki/columns">columns</a>
+<a href = "https://github.com/caneruguz/treebeard/wiki/columnTitles">columnTitles</a>
+</li>
+<li>
+<a href = "https://github.com/caneruguz/treebeard/wiki/resolveRows">resolveRows</a>
 </li>
 <li>
 <a href = "https://github.com/caneruguz/treebeard/wiki/showFilter">showFilter</a>
