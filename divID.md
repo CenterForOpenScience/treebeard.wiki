@@ -10,5 +10,5 @@ var options ={
 }
 ```
 
-## Tips:
+## Notes:
 - Remember that this is not a CSS Selector, your div needs to have this string as ID. Don't include '#' in your string. 
