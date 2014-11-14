@@ -50,6 +50,9 @@
 <a href = "https://github.com/caneruguz/treebeard/wiki/allowMove">allowMove</a>
 </li>
 <li>
+<a href = "https://github.com/caneruguz/treebeard/wiki/sortButtonSelector">sortButtonSelector</a>
+</li>
+<li>
 <a href = "https://github.com/caneruguz/treebeard/wiki/onfilter">onfilter</a>
 </li>
 <li>
