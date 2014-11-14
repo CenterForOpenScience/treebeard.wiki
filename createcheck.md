@@ -4,7 +4,7 @@
 
 | Parameters  |Type| Explanation |
 | ------------- | ------------- | ------------- |
-| this |Object| treebeard object |
+| this |Object| Treebeard object with its public methods ([API](https://github.com/caneruguz/treebeard/wiki/Treebeard-API)) |
 | item |Object| Item to be added.  raw item, not _item object |
 | parent |Object| parent to be added to = _item object |
 
