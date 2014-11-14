@@ -1,15 +1,11 @@
 ## What is Treebeard?
 **Treebeard** is a hierarchical grid that is built with the Mithril Javascript Framework.
 
-Treebeard is great for modeling file tree systems that can manage and organize files and folders. With its Mithril backend, many of the processes of Treebeard are very fast and easily extendable. As well, the process of creating your own hierarchical grid is very intuitive and users can easily control how simple or complex their grids are ju
-st by adjusting a set of options. Afterwards just pass in these set of options into Treebeard and it will take care of the rest of the work.
-## What does Treebeard come with?
-1. **Predefined Schemas** : To easily instantiate folder functionality and/or additional actions
-2. **Built in Support for Dropzone** : To allow users to be able to drag and drop files from your desktop into their grids for easy upload
-3. **Default Themes** : To provide users a set theme to use if they do not want to design one from scratch
+Treebeard is great for modeling file tree systems that can manage and organize files and folders. With its Mithril backend, many of the processes of Treebeard are very fast and easily extendable. The process of creating your own hierarchical grid is very intuitive and users can easily control how simple or complex their grids are just by adjusting a set of options. Check out the rest of our documentation for detailed instructions on how to customize Treebeard options. 
 
-## Why Treebeard?
-1. Many current hierarchical grid implementations can become very slow if a large number of files are being displayed, but Treebeard can easily load thousands of files without it affecting processing speeds. Because Treebeards uses view optimizations, whether the data is 500 rows or 200,000; interaction speeds will not change. 
-2. The process of creating a tree is very straightforward to users of any level of experience.
-3. A Treebeard grid can be extended easily to include custom events, and almost any part of the display can be adjusted.
-4. Users have access to the Treebeard CSS classes so they can easily create new themes
+## Why Treebeard? 
+1. **Optimized views** : Whether you have 20 items or 200,000; Treebeard will display and work with your data without any noticable delays. 
+2. **Built in Support for Dropzone** : Since file upload is common to folder views dropzone is integrated into Treebeard. 
+3. **Notifications and Modals** : Treebeard comes with its own row notification and internal modals that appear inside your Treebeard container. 
+4. **Extendable** : You can change almost any area of Treebeard and make it work for you with strong callback system without touching the source code.
+5. **Themeable** : Adjusting treebeard styles will allow you to completely change the look of treebeard. You can also use your own icons for files and folders.  
