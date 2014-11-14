@@ -1,6 +1,6 @@
-| Option | Explanation |
-| ------------- | ------------- |
-| boolean  | Determines whether the grid starts with pagination or not  |
+| Option | Default | Explanation |
+| ------------- | ------------- | ------------- |
+| boolean  | False |Determines whether the grid starts with pagination or not. |
 
 ###Example:
 ```javascript
