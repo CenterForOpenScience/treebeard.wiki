@@ -1,9 +1,10 @@
 ## Installation
 ### Add Globally
-Include JQuery, Mithril, and Treebeard
+You will need to include jQuery, jQuery UI and MithrilJS files and add the two files required for Treebeard (`treebeard.js` and `treebeard.css` -- both can be found under the `/dist` folder and minified versions are also available).
 
 ```html
 <link rel="stylesheet" href="dist/treebeard.css" type="text/css" />
+...
 <script src="https://code.jquery.com/jquery-2.1.1.min.js"></script>
 <script src="path/to/mithril.js"></script>
 <script src="path/to/treebeard.js"></script>
@@ -17,8 +18,6 @@ Treebeard is now on bower. You can install from the command line and save as a d
 
     bower install treebeard --save
 
-### CDN
-Coming
 
 ## Creating a New Grid
 To create a new grid in Treebeard, all you need to do is pass in a set of options into `Treebeard.run()` and it will populate into the specified div in your HTML. Please view our [Options](https://github.com/caneruguz/treebeard/wiki/Options) page for further explanations of the options we have to offer.
@@ -42,18 +41,18 @@ Example:
 </html>
 ```
 ## Adding Data
-The options include the `filesData` property which can take either an array you made yourself.
+The options include the `filesData` property which can take either an array you made yourself or a link that returns a json array. If your links are returning objects only load your return information first and then add that into treebeard. 
 
-When you are inputting your data as an array of objects, it must have the `id`, `name`, and  `kind`(either `"folder"` or `"item"`) properties.
+When you are inputting your data as an array of objects, it must have the `name`, and  `kind`(either `"folder"` or `"item"`) properties. Treebeard assigns unique ID's to the elements for its operation. 
 
 Example:
 ```javascript
 var files = [
-    {id: 1, name: 'My Documents', kind: 'folder',
+    {name: 'My Documents', kind: 'folder',
     children: [
-      {id: 2, name: 'mydoc.txt', kind: 'item'},
+      {name: 'mydoc.txt', kind: 'item'},
     ]},
-    {id: 3, name: 'Music', kind: 'folder',
+    {name: 'Music', kind: 'folder',
     children: [
       {id: 4, name: 'psycho-killer.mp3', kind: 'item'}
     ]}
@@ -70,10 +69,11 @@ var options = {
 
 ## Dependencies
 
-Treebeard requires jquery and jquery UI. If you aren't already using these here's where you can add them: 
+Treebeard requires jQuery, jQuery UI and Mithril. If you aren't already using these here's where you can add them: 
 
 * Jquery : http://jquery.com/
 * Jquery UI : http://jqueryui.com/
+* Mithril JS : http://lhorie.github.io/mithril/installation.html
 
 Treebeard also relies on font-aweome icons, but these are not hard dependencies as you can replace how icons are shown. If you are already using font-awesome you don't need to do anything else. If not download and place the font files and font css to any location on your project (as long as the page that runs treebeard has the css loaded it will work)
 
