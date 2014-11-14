@@ -34,3 +34,4 @@ var options ={
 
 ## Notes
 - You can define the path in any way you like, but Treebeard does not validate URLs to allow for flexibility so make sure your URL works. 
+- This is one option that you HAVE to define. The default option is for the demo. 
