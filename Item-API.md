@@ -83,3 +83,19 @@ Treebeard provides methods to find related Items from the item you are given.
     // moves the item to underneath item id 42
     item.move(42)
 ```
+
+**Check if item is ancestor**
+   
+```javascript
+    if(item.isAncestor(anotherItem)){
+    // ...
+    }
+```
+
+**Check if item is descendant**
+   
+```javascript
+    if(item.isDescendant(anotherItem)){
+    // ...
+    }
+```
