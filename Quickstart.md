@@ -43,6 +43,7 @@ Example:
             allowMove : true,
             multiselect : true,
             hoverClass : 'hoverClass',
+            hoverClassMultiselect : undefined,
             moveClass : 'tb-draggable',
             resolveRows : function (item) {
                 return [            // Defines columns based on data
