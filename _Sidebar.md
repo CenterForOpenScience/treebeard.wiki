@@ -65,9 +65,6 @@
 
             <li><a href="https://github.com/caneruguz/treebeard/wiki/resolveIcon">resolveIcon</a></li>
 
-            <li><a href="https://github.com/caneruguz/treebeard/wiki/resolveUploadUrl">resolveUploadUrl</a></li>
-
-            <li><a href="https://github.com/caneruguz/treebeard/wiki/resolveLazyloadUrl">resolveLazyloadUrl</a></li>
         </ul>
     </li>
 
@@ -80,7 +77,11 @@
     <li><a href="https://github.com/caneruguz/treebeard/wiki/Notify">Notify</a></li>
 
     <li><a href="https://github.com/caneruguz/treebeard/wiki/using-dropzone">Using Dropzone</a></li>
+        <ul>
+            <li><a href="https://github.com/caneruguz/treebeard/wiki/resolveUploadUrl">resolveUploadUrl</a></li>
 
+            <li><a href="https://github.com/caneruguz/treebeard/wiki/resolveLazyloadUrl">resolveLazyloadUrl</a></li>
+        </ul>
     <li><a href="https://github.com/caneruguz/treebeard/wiki/Styling-the-Grid">Styling the Grid</a></li>
 
     <li><a href="https://github.com/caneruguz/treebeard/wiki/FAQs">FAQs</a></li>
