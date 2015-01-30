@@ -14,28 +14,28 @@
 var options ={
     ...
     columnTitles : function() {
-                return [
-                    {
-                        title: "Title",
-                        width: "50%",
-                        sortType : "text",
-                        sort : true
-                    },
-                    {
-                        title: "Author",
-                        width : "25%",
-                        sortType : "text"
-                    },
-                    {
-                        title: "Age",
-                        width : "10%",
-                        sortType : "number"
-                    },
-                    {
-                        title: "Actions",
-                        width : "15%"
-                    }
-                ]},
+                   return [
+        {
+            title: "Title",
+            width: "50%",
+            sortType : "text",
+            sort : true
+        },
+        {
+            title: "Author",
+            width : "25%",
+            sortType : "text"
+        },
+        {
+            title: "Age",
+            width : "10%",
+            sortType : "number"
+        },
+        {
+            title: "Actions",
+            width : "15%"
+        }
+    ]},
     ...
 }
 ```
