@@ -4,7 +4,7 @@ Determines if there should be a title for the entire Table or not.
 | ------------- | ------------- |
 | boolean  | false will not show any title. |
 | String  | String of the title of the grid  |
-| function  | A function that returns a string of the title of the grid |
+| function  | A function that returns a mithril m() template |
 
 ###Boolean Example:
 ```javascript
@@ -25,10 +25,12 @@ var options ={
 ```
 
 ###Function Example:
+The function needs to return a proper Mithril templte using m() : http://lhorie.github.io/mithril/mithril.html
+
 ```javascript
 var options ={
     ...
-    title : function(){return "Look! Function Title"},
+    title : function(){return m('span', 'My Grid Title') },
     ...
 }
 ```
