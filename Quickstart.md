@@ -24,21 +24,74 @@ To create a new grid in Treebeard, all you need to do is pass in a set of option
 
 Example:
 ```html
-<html>
     <div id ="myGrid"></div>
 
     <script>
-        var myGridOptions = {
-                divID : 'myGrid',
-                rowHeight : 35,
-                showTotal : 15,
-                paginate : false,
+       /*
+         *  User defined options
+         */
+        var options = {
+            divID : 'grid',
+            filesData : "tree.json",
+            rowHeight : 35,
+            showTotal : 15,
+            paginate : false,
+            paginateToggle : false,
+            lazyLoad : true,
+            useDropzone : true,
+            uploadURL : "",
+            allowMove : true,
+            multiselect : true,
+            hoverClass : 'hoverClass',
+            moveClass : 'tb-draggable',
+            resolveRows : function (item) {
+                return [            // Defines columns based on data
+                    {
+                        data : "title",  // Data field name
+                        folderIcons : true,
+                        filter : true,
+                        css : 'tb-draggable'
+                    },
+                    {
+                        data : "person",
+                        filter : true
+                    },
+                    {
+                        data : "age",
+                        filter : false
+                    },
+                    {
+                        data : "action",
+                        sortInclude : false,
+                        filter : false,
+                        custom : function (row, col) {
+                            var that = this;
+                            return m("button.tb-button", {
+                                onclick: function _deleteClick(e) {
+                                    e.stopPropagation();
+                                    that.deleteNode(row.parentID, row.id);
+                                }
+                            }, " X ");
+                        }
+                    }
+                ];
+            },
+            dropEvents : {
+                over : function(event, ui) {
+                },
+                drop : function(event, ui) {
+                    console.log("dropped", event, ui);
+                    console.log($(ui.draggable).text());
+                }
+            }
+
         }
-
-    Treebeard.run(myGridOptions);
-
+        /*
+         *  User defined code to implement Treebeard anywhere on the page.
+         */
+        var myTreebeard = Treebeard(options);
     </script>
-</html>
+
 ```
 ## Adding Data
 The options include the `filesData` property which can take either an array you made yourself or a link that returns a json array. If your links are returning objects only load your return information first and then add that into treebeard. 
