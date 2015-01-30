@@ -3,6 +3,10 @@
 
 Treebeard is great for modeling file tree systems that can manage and organize files and folders. With its Mithril backend, many of the processes of Treebeard are very fast and easily extendable. The process of creating your own hierarchical grid is very intuitive and users can easily control how simple or complex their grids are just by adjusting a set of options. Check out the rest of our documentation for detailed instructions on how to customize Treebeard options. 
 
+<p>
+   <img src="https://raw.githubusercontent.com/caneruguz/treebeard/develop/demo/treebeard_example.png" alt="Treebeard example screenshot" /> 
+</p>
+
 ## Why Treebeard? 
 1. **Optimized views** : Whether you have 20 items or 200,000; Treebeard will display and work with your data without any noticable delays. 
 2. **Built in Support for Dropzone** : Since file upload is common to folder views dropzone is integrated into Treebeard. 
