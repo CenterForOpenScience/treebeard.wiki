@@ -1,7 +1,15 @@
 ## Basic Options
-The options you pass are conbined with the default options in Treebeard.run. Below you can see some sensible defaults. All these options can be overwritten and you can find details in the indidual option pages
+The options you pass are conbined with the default options in Treebeard.run. Below you can see some sensible defaults. All these options can be overwritten and you can find details in the indivual option pages
+
+### Quick Guide 
+
+Some of the options below have values, you don't have to use what is here, but they are the defaults.
 
 ```javascript
+    /**
+     * Treebeard default options as a constructor so multiple different types of options can be established.
+     * Implementations have to declare their own "filesData", "columnTitles", "resolveRows", all others are optional
+     */
     var Options = function() {
         this.divID = "myGrid";          // This div must be in the html already or added as an option
         this.filesData = "small.json";  // REQUIRED: Data in Array or string url
@@ -10,7 +18,6 @@ The options you pass are conbined with the default options in Treebeard.run. Bel
         this.paginateToggle = false;    // Show the buttons that allow users to switch between scroll and paginate.
         this.uploads = false;           // Turns dropzone on/off.
         this.multiselect = false;       // turns ability to multiselect with shift or command keys
-        this.filterStyle = { float : 'right', width : '50%'}; // Adds style control to the filter box.
         this.columnTitles = function () {   // REQUIRED: Adjust this array based on data needs.
             return [
                 {
@@ -33,7 +40,8 @@ The options you pass are conbined with the default options in Treebeard.run. Bel
                     title: "Actions",
                     width : "15%"
                 }
-            ]};
+            ];
+        };
         this.resolveRows = function (item) { // REQUIRED: How rows should be displayed based on data.
             return [
                 {
@@ -43,11 +51,12 @@ The options you pass are conbined with the default options in Treebeard.run. Bel
                 }
             ];
         };
+        this.filterPlaceholder = 'Search';
         this.resizeColumns = true;      // whether the table columns can be resized.
         this.hoverClass = undefined;    // Css class for hovering over rows
         this.hoverClassMultiselect = 'tb-multiselect'; // Css class for hover on multiselect
         this.showFilter = true;         // Gives the option to filter by showing the filter box.
-        this.title = "Grid Title";      // Title of the grid, boolean, string OR function that returns a string.
+        this.title = null;      // Title of the grid, boolean, string OR function that returns a string.
         this.allowMove = true;          // Turn moving on or off.
         this.moveClass = undefined;     // Css class for which elements can be moved. Your login needs to add these to appropriate elements.
         this.sortButtonSelector = {};   // custom buttons for sort, needed because not everyone uses FontAwesome
@@ -65,7 +74,6 @@ The options you pass are conbined with the default options in Treebeard.run. Bel
         this.togglecheck = function (item) {
             // this = treebeard object;
             // item = folder to toggle
-            console.log("Togglecheck", this, item);
             return true;
         };
         this.onfilter = function (filterText) {   // Fires on keyup when filter text is changed.
@@ -149,7 +157,7 @@ The options you pass are conbined with the default options in Treebeard.run. Bel
         };
         this.resolveRefreshIcon = function(){
             return m('i.icon-refresh.icon-spin');
-        }
+        };
         this.resolveToggle = function (item) {
             var toggleMinus = m("i.fa.fa-minus-square-o", " "),
                 togglePlus = m("i.fa.fa-plus-square-o", " ");
@@ -189,5 +197,8 @@ The options you pass are conbined with the default options in Treebeard.run. Bel
             // this = treebeard object;
             // Item = item acted on
         };
-    }
+        this.ondataload = function (item) {
+            // this = treebeard object;
+        };
+    };
 ```
