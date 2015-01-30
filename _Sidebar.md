@@ -53,12 +53,6 @@
 
             <li><a href="https://github.com/caneruguz/treebeard/wiki/ondelete">ondelete</a></li>
 
-            <li><a href="https://github.com/caneruguz/treebeard/wiki/movecheck">movecheck</a></li>
-
-            <li><a href="https://github.com/caneruguz/treebeard/wiki/onmove">onmove</a></li>
-
-            <li><a href="https://github.com/caneruguz/treebeard/wiki/movefail">movefail</a></li>
-
             <li><a href="https://github.com/caneruguz/treebeard/wiki/addcheck">addcheck</a></li>
 
             <li><a href="https://github.com/caneruguz/treebeard/wiki/onadd">onadd</a></li>
