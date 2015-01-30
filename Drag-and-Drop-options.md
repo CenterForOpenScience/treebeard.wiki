@@ -6,7 +6,7 @@ https://github.com/caneruguz/treebeard/wiki/multiselect
 ## Options
 
 | Option  | Type | Default |  Explanation |
-| ------------- | ------------- |
+| ------------- | ------------- | ------------- |------------- |
 | allowMove  | Boolean | true | Determines whether to turn on/off the drag and drop feature to move files/folders around  |
 | dragOptions | Object| {} | jQuery UI draggable options without the methods | 
 | dropOptions | Object| {} | jQuery UI droppable options without the methods | 
