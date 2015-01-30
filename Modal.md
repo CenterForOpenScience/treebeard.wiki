@@ -1,5 +1,8 @@
 Treebeard has it's own modal that works exactly like a bootstrap modal but covers only the grid table and not the entire website. Use of this modal is completely optional. 
 
+<p>
+   <img src="https://raw.githubusercontent.com/caneruguz/treebeard/master/demo/modal_screenshot.png" alt="Modal screenshot" /> 
+</p>
 If you would like to use a modal you can update the modal data and use it's methods to change the view: 
 
 **Update Modal**
