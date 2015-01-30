@@ -51,7 +51,7 @@
 <a href = "https://github.com/caneruguz/treebeard/wiki/title">title</a>
 </li>
 <li>
-<a href = "https://github.com/caneruguz/treebeard/wiki/allowMove">allowMove</a>
+<a href = "https://github.com/caneruguz/treebeard/wiki/allowMove">Drag and Drop</a>
 </li>
 <li>
 <a href = "https://github.com/caneruguz/treebeard/wiki/sortButtonSelector">sortButtonSelector</a>
