@@ -31,8 +31,10 @@
 <li>
 <a href = "https://github.com/caneruguz/treebeard/wiki/uploads">uploads</a>
 </li>
+<li>
+<a href = "https://github.com/caneruguz/treebeard/wiki/multiselect">multiselect</a>
+</li>
 
-https://github.com/caneruguz/treebeard/wiki/multiselect
 <li>
 <a href = "https://github.com/caneruguz/treebeard/wiki/columnTitles">columnTitles</a>
 </li>
