@@ -59,6 +59,7 @@
 
             <li><a href="https://github.com/caneruguz/treebeard/wiki/onselectrow">onselectrow</a></li>
 
+onmouseoverrow
             <li><a href="https://github.com/caneruguz/treebeard/wiki/ontogglefolder">ontogglefolder</a></li>
 
             <li><a href="https://github.com/caneruguz/treebeard/wiki/dropzone">dropzone</a></li>
