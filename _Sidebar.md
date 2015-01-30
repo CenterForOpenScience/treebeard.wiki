@@ -41,6 +41,8 @@
 
             <li><a href="https://github.com/caneruguz/treebeard/wiki/onload">onload</a></li>
 
+            <li><a href="https://github.com/caneruguz/treebeard/wiki/togglecheck">togglecheck</a></li>
+
             <li><a href="https://github.com/caneruguz/treebeard/wiki/onfilterreset">onfilterreset</a></li>
 
             <li><a href="https://github.com/caneruguz/treebeard/wiki/createcheck">createcheck</a></li>
