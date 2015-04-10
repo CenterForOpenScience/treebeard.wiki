@@ -18,7 +18,7 @@ var files = [
 
 var options ={
     ....
-    filesData : 'files',
+    filesData : files,
     ...
 }
 ```
