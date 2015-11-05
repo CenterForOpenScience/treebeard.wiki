@@ -24,14 +24,14 @@ To create a new grid in Treebeard, all you need to do is pass in a set of option
 
 Example:
 ```html
-    <div id ="myGrid"></div>
+    <div id="myGrid"></div>
 
     <script>
        /*
          *  User defined options
          */
         var options = {
-            divID : 'grid',
+            divID : 'myGrid',
             filesData : "tree.json",
             rowHeight : 35,
             showTotal : 15,
@@ -85,7 +85,7 @@ Example:
                 }
             }
 
-        }
+        };
         /*
          *  User defined code to implement Treebeard anywhere on the page.
          */
