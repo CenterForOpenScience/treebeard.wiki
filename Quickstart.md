@@ -39,7 +39,9 @@ Example:
             paginateToggle : false,
             lazyLoad : true,
             uploads : true,
-            uploadURL : "",
+            dropzone : {
+                url : ""
+            },
             allowMove : true,
             multiselect : true,
             hoverClass : 'hoverClass',
