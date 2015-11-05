@@ -38,7 +38,7 @@ Example:
             paginate : false,
             paginateToggle : false,
             lazyLoad : true,
-            useDropzone : true,
+            uploads : true,
             uploadURL : "",
             allowMove : true,
             multiselect : true,
